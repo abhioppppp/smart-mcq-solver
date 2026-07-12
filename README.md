@@ -13,9 +13,7 @@ The objective is to build a model that predicts the top 3 most likely answers fo
 ## Repository Structure
 data/
 notebooks/
-scripts/
 reports/
-models/
 
 
 ## Milestone Branches
@@ -23,5 +21,7 @@ models/
 - milestone-1
 - milestone-2
 - milestone-3
+- milestone-4
+- milestone-5
 
 All milestone work will be done in the respective milestone branches before merging into main.
