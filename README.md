@@ -13,9 +13,8 @@ The objective is to build a model that predicts the top 3 most likely answers fo
 ## Repository Structure
 data/
 notebooks/
-scripts/
 reports/
-models/
+
 
 
 ## Milestone Branches
